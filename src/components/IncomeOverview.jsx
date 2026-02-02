@@ -6,8 +6,9 @@ import {Plus} from "lucide-react";
 const IncomeOverview = ({transactions, onAddIncome}) => {
     const [chartData, setChartData] = useState([]);
     useEffect(() => {
+          console.log("Transactions:", transactions);
         const result = prepareIncomeLineChartData(transactions);
-        console.log(result);
+        console.log("Chart Data:" ,result);
         setChartData(result);
 
         return () => {};

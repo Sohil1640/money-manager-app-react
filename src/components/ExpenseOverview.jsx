@@ -4,6 +4,8 @@ import CustomLineChart from "./CustomLineChart.jsx";
 import {prepareIncomeLineChartData} from "../util/util.js";
 
 const ExpenseOverview = ({transactions, onExpenseIncome}) => {
+    console.log(transactions);
+
     const [chartData, setChartData] = useState([]);
 
     useEffect(() => {

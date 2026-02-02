@@ -5,7 +5,7 @@ import Input from "./Input.jsx";
 // Add 'categories' prop
 const AddExpenseForm = ({ onAddExpense, categories }) => {
     const [expense, setExpense] = useState({ // Renamed 'income' state to 'expense' for clarity
-        name,
+        name:"",
         categoryId: "", // Changed from 'category' to 'categoryId'
         amount: "",
         date: "",

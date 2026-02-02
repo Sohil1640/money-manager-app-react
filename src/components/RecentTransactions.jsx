@@ -14,7 +14,8 @@ const RecentTransactions = ({transactions, onMore}) => {
             </div>
 
             <div className="mt-6">
-                {transactions?.slice(0, 5)?.map(item => (
+                {transactions?.slice(0, 5)?.map((item)=> (
+                    
                     <TransactionInfoCard
                         key={item.id}
                         title={item.name}

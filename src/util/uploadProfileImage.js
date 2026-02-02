@@ -1,6 +1,6 @@
 import {API_ENDPOINTS} from "./apiEndpoints.js";
 
-const CLOUDINARY_UPLOAD_PRESET = "moneymanager";
+const CLOUDINARY_UPLOAD_PRESET = "first_time_using_cloudinary";
 
 const uploadProfileImage = async (image) => {
     const formData = new FormData();
